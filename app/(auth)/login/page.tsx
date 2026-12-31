@@ -23,7 +23,7 @@ export default function LoginPage() {
       {/* Photo panel, hidden on small screens. Put login.jpg in /public */}
       <section
         className="hidden flex-col justify-end gap-6 bg-neutral-950 bg-cover bg-top p-10 text-white lg:flex"
-        style={{ backgroundImage: "linear-gradient(transparent 40%, #0a0a0a 75%), url(/login.jpg)" }}
+        style={{ backgroundImage: "linear-gradient(transparent 40%, #0a0a0a 75%), url(/auth_hero.jpg)" }}
       >
         <span className="h-0.5 w-6 bg-white" />
         <h2 className="font-sans text-5xl font-normal normal-case leading-tight">

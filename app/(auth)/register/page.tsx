@@ -24,7 +24,7 @@ export default function RegisterPage() {
       {/* Photo panel, hidden on small screens. Put register.jpg in /public */}
       <section
         className="hidden flex-col justify-end gap-6 bg-neutral-950 bg-cover bg-top p-10 text-white lg:flex"
-        style={{ backgroundImage: "linear-gradient(transparent 40%, #0a0a0a 75%), url(/register.jpg)" }}
+        style={{ backgroundImage: "linear-gradient(transparent 40%, #0a0a0a 75%), url(/auth_hero.jpg)" }}
       >
         <h2 className="font-sans text-5xl font-normal normal-case leading-tight">
           Cultivate your<br /><em className="font-semibold">Legacy.</em>
